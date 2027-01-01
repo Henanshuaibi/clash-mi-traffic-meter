@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClashMi 流量</string>
+    <string name="notif_channel_name">Clash Mi 后台流量采集</string>
+    <string name="notif_channel_desc">持续统计本机 Clash Mi 代理链与域名流量</string>
+</resources>
